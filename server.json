@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.indiatravelregister/mcp",
+  "title": "IndiaTravelRegister",
+  "description": "Indian stays, cabs, travel agents and places, with direct enquiries.",
+  "version": "1.0.0",
+  "websiteUrl": "https://indiatravelregister.com",
+  "repository": {
+    "url": "https://github.com/rchtjn-ec/indiatravelregister-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indiatravelregister.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://indiatravelregister.com/icon-512.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

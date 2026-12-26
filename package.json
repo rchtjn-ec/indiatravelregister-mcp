@@ -1,0 +1,16 @@
+{
+  "name": "@rchtjn-ec/indiatravelregister-mcp",
+  "version": "1.0.0",
+  "description": "Indian stays, cabs, travel agents and places, with direct enquiries.",
+  "type": "module",
+  "bin": {
+    "indiatravelregister-mcp": "./bin.js"
+  },
+  "files": ["bin.js", "README.md", "server.json", ".mcp.json"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rchtjn-ec/indiatravelregister-mcp.git"
+  },
+  "homepage": "https://indiatravelregister.com"
+}

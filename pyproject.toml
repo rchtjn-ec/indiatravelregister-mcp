@@ -1,0 +1,14 @@
+[project]
+name = "indiatravelregister-mcp"
+version = "1.0.0"
+description = "Indian stays, cabs, travel agents and places, with direct enquiries."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://indiatravelregister.com"
+MCP = "https://indiatravelregister.com/mcp"
+
+[project.scripts]
+indiatravelregister-mcp = "indiatravelregister_mcp:main"
