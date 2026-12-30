@@ -3,7 +3,7 @@
   "name": "com.indiatravelregister/mcp",
   "title": "IndiaTravelRegister",
   "description": "Indian stays, cabs, travel agents and places, with direct enquiries.",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "websiteUrl": "https://indiatravelregister.com",
   "repository": {
     "url": "https://github.com/rchtjn-ec/indiatravelregister-mcp",

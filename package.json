@@ -1,6 +1,6 @@
 {
   "name": "@rchtjn-ec/indiatravelregister-mcp",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Indian stays, cabs, travel agents and places, with direct enquiries.",
   "type": "module",
   "bin": {

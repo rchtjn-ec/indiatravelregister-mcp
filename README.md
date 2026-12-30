@@ -8,7 +8,7 @@ Official hosted [Model Context Protocol](https://modelcontextprotocol.io/) serve
 - Docs: https://indiatravelregister.com
 - Guide: https://indiatravelregister.com/llms.txt
 - OpenAPI / API: https://indiatravelregister.com/openapi.json
-- Live version: 1.0.0
+- Live version: 1.2.0
 
 ## Connect
 
@@ -30,7 +30,7 @@ claude mcp add --transport http indiatravelregister https://indiatravelregister.
 
 ## What it does
 
-Free MCP for Indian hotels, homestays, cabs and travel agents, with direct email enquiries. No key. v1.0.0.
+Free MCP for Indian hotels, homestays, cabs and travel agents, with direct email enquiries. No key. v1.2.0.
 
 This repository is a listing and starter wrapper. The server itself runs at the URL above.
 
